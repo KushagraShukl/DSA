@@ -9,7 +9,7 @@ public:
             int ws = i-j+1;
             while(ws - maxFreq > k){
                 freq[s[j] - 'A']--;
-                //maxFreq = max(maxFreq, freq[s[j] - 'A']);
+                maxFreq = max(maxFreq, freq[s[j] - 'A']);
                 j++;
                 ws--;
             }
